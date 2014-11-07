@@ -39,3 +39,4 @@ Realtime interactive demo(Face++): http://www.faceplusplus.com/demo-son/
 
 对face++在人脸检测和属性估计的性能在我们收集到的实地视频上评估
 
+http://www.faceplusplus.com/the-first-face-java-program/
