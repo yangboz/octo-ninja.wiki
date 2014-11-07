@@ -2,7 +2,7 @@
 [Type the document subtitle]
 
      
-2014/11/3
+2014/11/7
 
  
 1	演示系统功能概要
@@ -32,6 +32,7 @@
 
 face++ 提供人脸检测的离线SDK（支持Java等语言，但不包括c++）和在线的属性估计。在这种情况下，如何支持摄像头接入和实时视频流的分析？如何实现视频分析和服务器应用的接口？
 
+Realtime interactive demo(Face++): http://www.faceplusplus.com/demo-son/
 4	当前工作 
 
 4.1	Face++
