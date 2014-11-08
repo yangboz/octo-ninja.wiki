@@ -47,3 +47,5 @@ http://www.faceplusplus.com/the-first-face-java-program/
 Quick solution(Python Pandas+Restful+Ionic): https://pypi.python.org/pypi/rest-pandas
 
 http://www.ibm.com/developerworks/cloud/library/cl-datascienceincloud/
+
+http://blog.pivotal.io/pivotal/case-studies-2/mobile-video-big-data-architecture-with-spring-xdhadoophawqredis-measuring-live-usage
