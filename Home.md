@@ -39,13 +39,3 @@ Realtime interactive demo(Face++): http://www.faceplusplus.com/demo-son/
 4.1	Face++
 
 对face++在人脸检测和属性估计的性能在我们收集到的实地视频上评估
-
-References:
-
-http://www.faceplusplus.com/the-first-face-java-program/
-
-Quick solution(Python Pandas+Restful+Ionic): https://pypi.python.org/pypi/rest-pandas
-
-http://www.ibm.com/developerworks/cloud/library/cl-datascienceincloud/
-
-http://blog.pivotal.io/pivotal/case-studies-2/mobile-video-big-data-architecture-with-spring-xdhadoophawqredis-measuring-live-usage
