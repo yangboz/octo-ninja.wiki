@@ -60,11 +60,11 @@ Send some more requests and check how they are working:
 
 Counters should be available at: 
 
-[http://localhost:9393/metrics/field-value-counters/brand ](http://localhost:9393/metrics/field-value-counters/brand )
+[http://localhost:9393/metrics/field-value-counters/carsBrandCounter ](http://localhost:9393/metrics/field-value-counters/carsBrandCounter )
 
 and 
 
-[http://localhost:9393/metrics/field-value-counters/model](http://localhost:9393/metrics/field-value-counters/model)
+[http://localhost:9393/metrics/field-value-counters/carsModelsCounter](http://localhost:9393/metrics/field-value-counters/carsModelsCounter)
 
 5.Then create aggregare counter (a counter that stores timestamp with incoming data, so you may measure by last year, month, etc.)
 
