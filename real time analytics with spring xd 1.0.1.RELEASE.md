@@ -109,4 +109,4 @@ I’ve created very simple project for testing purposes. Give it a try: https://
 
 6.Enjoy your real time analytics :) It should look like this:
 
-image::https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png[Dashboard_car.png]
+![https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png](https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png)
