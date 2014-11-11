@@ -105,8 +105,10 @@ You should see the data you have seen before.
 
 5.Post some more request and watch it change. Looks great :) 
 
-I’ve created very simple project for testing purposes. Give it a try: https://bitbucket.org/jakubmarciniak/spring-xd-cars-stream
+The original author has created very simple project for testing purposes. Give it a try: https://bitbucket.org/jakubmarciniak/spring-xd-cars-stream
 
 6.Enjoy your real time analytics :) It should look like this:
 
 ![https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png](https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png)
+
+Original article: [http://www.apilia.pl/real-time-analytics-with-spring-xd/?lang=en](http://www.apilia.pl/real-time-analytics-with-spring-xd/?lang=en)
