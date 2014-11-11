@@ -20,15 +20,15 @@ In case of OutOfMemoryError modify DEFAULT_JVM_OPTS to DEFAULT_JVM_OPTS=”-Xmx5
 
 *Streams and metrics configuration*
 
-1. Open Spring XD shell (prefarably in another bash session)
+1.Open Spring XD shell (prefarably in another bash session)
 
-2. Create stream used to acquire and process incoming data
+2.Create stream used to acquire and process incoming data
 
 stream create --name cars --definition "http --port=8091 | file" --deploy
 
 This stream opens TCP port 8091 and listens for POST request. All acquired data are stored by default in the /tmp/xd/output/ folder. In this case /tmp/xd/output/cars.out. There are plenty of options available. Have a look at them in the documentation: http://docs.spring.io/spring-xd/.
 
-3. Create simple counter
+3.Create simple counter
 
 stream create --name carsCounter --definition "tap:stream:cars > counter" --deploy
 
@@ -40,7 +40,7 @@ or by xd-shell: http post --target=http://localhost:8091 --data '{"brand": "ALFA
 
 You can test it: http://localhost:9393/metrics/counters/carsCounter
 
-4. Let’s now create a counters that will count brands and models separately
+4.Let’s now create a counters that will count brands and models separately
 
 stream create --name carsBrandCounter --definition "tap:stream:cars > field-value-counter --fieldName=brand" --deploy
 
@@ -57,14 +57,14 @@ curl -d '{"brand": "AUDI", "model": "AUDI100"}' localhost:8091
 Counters should be available at: http://localhost:9393/metrics/field-value-counters/brand and 
 http://localhost:9393/metrics/field-value-counters/model
 
-5. Then create aggregare counter (a counter that stores timestamp with incoming data, so you may measure by last year, month, etc.)
+5.Then create aggregare counter (a counter that stores timestamp with incoming data, so you may measure by last year, month, etc.)
 
 stream create --name carsAggregateCounter --definition "tap:stream:cars > aggregatecounter"
 
 You may test it here: http://localhost:9393/metrics/aggregate-counters/carsAggregateCounter
 .spring-xd/xd/bin/xd-singlenode
 
-*Real Time Analytics
+*Real Time Analytics*
 
 To display the real time analytics I’ve used the sample dashboard from https://github.com/spring-projects/spring-xd-samples.
 
