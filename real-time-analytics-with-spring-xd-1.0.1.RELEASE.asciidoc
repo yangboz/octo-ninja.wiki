@@ -1,4 +1,4 @@
-Spring XD installation
+*Spring XD installation*
 
 1.Download the latest version of spring XD from: http://projects.spring.io/spring-xd. I’ve been using ver. 1.0.1.RELEASE.
 
