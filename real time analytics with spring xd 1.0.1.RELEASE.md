@@ -1,6 +1,6 @@
 **Spring XD installation**
 
-1.Download the latest version of spring XD from: http://projects.spring.io/spring-xd. I’ve been using ver. 1.0.1.RELEASE.
+1.Download the latest version of spring XD from: [http://projects.spring.io/spring-xd](http://projects.spring.io/spring-xd). I’ve been using ver. 1.0.1.RELEASE.
 
 2.Unzip it to any folder you like e.g. /Users/yangboz/spring-xd-1.0.1.RELEASE
 
@@ -18,17 +18,17 @@ add
 
 In case of OutOfMemoryError modify DEFAULT_JVM_OPTS to DEFAULT_JVM_OPTS=”-Xmx512M” in the startup script xd-singlenode
 
-6.Check if the server is running at: http://localhost:9393/. It should respond with JSON with available streams, counters, modules etc.
+6.Check if the server is running at: [http://localhost:9393/](http://localhost:9393/). It should respond with JSON with available streams, counters, modules etc.
 
-*Streams and metrics configuration*
+**Streams and metrics configuration**
 
 1.Open Spring XD shell (prefarably in another bash session)
 
 2.Create stream used to acquire and process incoming data
 
-   stream create --name cars --definition "http --port=8091 | file" --deploy
+    stream create --name cars --definition "http --port=8091 | file" --deploy
 
-This stream opens TCP port 8091 and listens for POST request. All acquired data are stored by default in the /tmp/xd/output/ folder. In this case /tmp/xd/output/cars.out. There are plenty of options available. Have a look at them in the documentation: http://docs.spring.io/spring-xd/.
+This stream opens TCP port 8091 and listens for POST request. All acquired data are stored by default in the /tmp/xd/output/ folder. In this case /tmp/xd/output/cars.out. There are plenty of options available. Have a look at them in the documentation: [http://docs.spring.io/spring-xd/](http://docs.spring.io/spring-xd/).
 
 3.Create simple counter
 
@@ -58,19 +58,24 @@ Send some more requests and check how they are working:
 
     curl -d '{"brand": "AUDI", "model": "AUDI100"}' localhost:8091
 
-Counters should be available at: http://localhost:9393/metrics/field-value-counters/brand and 
-http://localhost:9393/metrics/field-value-counters/model
+Counters should be available at: 
+
+[http://localhost:9393/metrics/field-value-counters/brand ](http://localhost:9393/metrics/field-value-counters/brand )
+
+and 
+
+[http://localhost:9393/metrics/field-value-counters/model](http://localhost:9393/metrics/field-value-counters/model)
 
 5.Then create aggregare counter (a counter that stores timestamp with incoming data, so you may measure by last year, month, etc.)
 
     stream create --name carsAggregateCounter --definition "tap:stream:cars > aggregatecounter"
 
-You may test it here: http://localhost:9393/metrics/aggregate-counters/carsAggregateCounter
+You may test it here: [http://localhost:9393/metrics/aggregate-counters/carsAggregateCounter](http://localhost:9393/metrics/aggregate-counters/carsAggregateCounter)
 .spring-xd/xd/bin/xd-singlenode
 
-*Real Time Analytics*
+**Real Time Analytics**
 
-To display the real time analytics I’ve used the sample dashboard from https://github.com/spring-projects/spring-xd-samples.
+To display the real time analytics I’ve used the sample dashboard from [https://github.com/spring-projects/spring-xd-samples](https://github.com/spring-projects/spring-xd-samples).
 
 1.Clone spring xd samples repository from github
 
@@ -94,7 +99,7 @@ If you don’t have ngnix installed you have to download it first. I had some pr
 
     sudo brew reinstall nginx
 
-4.Open dashboard: http://localhost:9889/dashboard.html
+4.Open dashboard: [http://localhost:9889/dashboard.html](http://localhost:9889/dashboard.html)
 
 You should see the data you have seen before.
 
