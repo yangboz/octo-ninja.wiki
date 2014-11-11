@@ -1,4 +1,4 @@
-*Spring XD installation*
+**Spring XD installation**
 
 1.Download the latest version of spring XD from: http://projects.spring.io/spring-xd. I’ve been using ver. 1.0.1.RELEASE.
 
@@ -10,7 +10,9 @@
 
 4.Add XD_HOME environment variable pointing to the installation.
 
-add     export XD_HOME=/Users/yangboz/spring-xd/xd in your .bash_profile file
+add
+     
+   export XD_HOME=/Users/yangboz/spring-xd/xd in your .bash_profile file
 
 5.Start Spring XD server 
 
