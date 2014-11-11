@@ -6,11 +6,11 @@
 
 3.Create symbolic link spring-xd pointing to your version
 
-ln -s /Users/yangboz/spring-xd-1.0.0.M5/ spring-xd
+    ln -s /Users/yangboz/spring-xd-1.0.0.M5/ spring-xd
 
 4.Add XD_HOME environment variable pointing to the installation.
 
-add export XD_HOME=/Users/yangboz/spring-xd/xd in your .bash_profile file
+add     export XD_HOME=/Users/yangboz/spring-xd/xd in your .bash_profile file
 
 5.Start Spring XD server 
 
@@ -24,42 +24,44 @@ In case of OutOfMemoryError modify DEFAULT_JVM_OPTS to DEFAULT_JVM_OPTS=”-Xmx5
 
 2.Create stream used to acquire and process incoming data
 
-stream create --name cars --definition "http --port=8091 | file" --deploy
+   stream create --name cars --definition "http --port=8091 | file" --deploy
 
 This stream opens TCP port 8091 and listens for POST request. All acquired data are stored by default in the /tmp/xd/output/ folder. In this case /tmp/xd/output/cars.out. There are plenty of options available. Have a look at them in the documentation: http://docs.spring.io/spring-xd/.
 
 3.Create simple counter
 
-stream create --name carsCounter --definition "tap:stream:cars > counter" --deploy
+    stream create --name carsCounter --definition "tap:stream:cars > counter" --deploy
 
 Try sending some data and check if counter is working:
 
-curl -d '{"brand": "ALFA", "model": "ALFA164"}' localhost:8091
+    curl -d '{"brand": "ALFA", "model": "ALFA164"}' localhost:8091
 
-or by xd-shell: http post --target=http://localhost:8091 --data '{"brand": "ALFA", "model": "ALFA164"}'
+or by xd-shell:    
+   
+    http post --target=http://localhost:8091 --data '{"brand": "ALFA", "model": "ALFA164"}'
 
 You can test it: http://localhost:9393/metrics/counters/carsCounter
 
 4.Let’s now create a counters that will count brands and models separately
 
-stream create --name carsBrandCounter --definition "tap:stream:cars > field-value-counter --fieldName=brand" --deploy
+    stream create --name carsBrandCounter --definition "tap:stream:cars > field-value-counter --fieldName=brand" --deploy
 
-stream create --name carsModelsCounter --definition "tap:stream:cars > field-value-counter --fieldName=model" --deploy
+    stream create --name carsModelsCounter --definition "tap:stream:cars > field-value-counter --fieldName=model" --deploy
 
 Send some more requests and check how they are working:
 
-curl -d '{"brand": "ALFA", "model": "ALFA164"}' localhost:8091
+    curl -d '{"brand": "ALFA", "model": "ALFA164"}' localhost:8091
 
-curl -d '{"brand": "ALFA", "model": "ALFA8C"}' localhost:8091
+    curl -d '{"brand": "ALFA", "model": "ALFA8C"}' localhost:8091
 
-curl -d '{"brand": "AUDI", "model": "AUDI100"}' localhost:8091
+    curl -d '{"brand": "AUDI", "model": "AUDI100"}' localhost:8091
 
 Counters should be available at: http://localhost:9393/metrics/field-value-counters/brand and 
 http://localhost:9393/metrics/field-value-counters/model
 
 5.Then create aggregare counter (a counter that stores timestamp with incoming data, so you may measure by last year, month, etc.)
 
-stream create --name carsAggregateCounter --definition "tap:stream:cars > aggregatecounter"
+    stream create --name carsAggregateCounter --definition "tap:stream:cars > aggregatecounter"
 
 You may test it here: http://localhost:9393/metrics/aggregate-counters/carsAggregateCounter
 .spring-xd/xd/bin/xd-singlenode
@@ -70,25 +72,25 @@ To display the real time analytics I’ve used the sample dashboard from https:/
 
 1.Clone spring xd samples repository from github
 
-git clone https://github.com/spring-projects/spring-xd-samples.git
+    git clone https://github.com/spring-projects/spring-xd-samples.git
 
 2.Open analytics-dashboard project
 
-cd spring-xd-samples/analytics-dashboard
+    cd spring-xd-samples/analytics-dashboard
 
 3.Start nginx server
 
-./start-nginx.sh
+    ./start-nginx.sh
 
 If you don’t have ngnix installed you have to download it first. I had some problems with that on a mac, but following commands solved it for me.
 
-sudo brew install nginx
+    sudo brew install nginx
 
-brew reinstall openssl
+    brew reinstall openssl
 
-brew link --force openssl
+    brew link --force openssl
 
-sudo brew reinstall nginx
+    sudo brew reinstall nginx
 
 4.Open dashboard: http://localhost:9889/dashboard.html
 
