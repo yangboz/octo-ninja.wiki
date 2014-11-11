@@ -63,3 +63,39 @@ stream create --name carsAggregateCounter --definition "tap:stream:cars > aggreg
 
 You may test it here: http://localhost:9393/metrics/aggregate-counters/carsAggregateCounter
 .spring-xd/xd/bin/xd-singlenode
+
+*Real Time Analytics
+
+To display the real time analytics I’ve used the sample dashboard from https://github.com/spring-projects/spring-xd-samples.
+
+1.Clone spring xd samples repository from github
+
+git clone https://github.com/spring-projects/spring-xd-samples.git
+
+2.Open analytics-dashboard project
+
+cd spring-xd-samples/analytics-dashboard
+
+3.Start nginx server
+
+./start-nginx.sh
+
+If you don’t have ngnix installed you have to download it first. I had some problems with that on a mac, but following commands solved it for me.
+
+sudo brew install nginx
+
+brew reinstall openssl
+
+brew link --force openssl
+
+sudo brew reinstall nginx
+
+4.Open dashboard: http://localhost:9889/dashboard.html
+
+You should see the data you have seen before.
+
+5.Post some more request and watch it change. Looks great :) 
+
+I’ve created very simple project for testing purposes. Give it a try: https://bitbucket.org/jakubmarciniak/spring-xd-cars-stream
+
+6.Enjoy your real time analytics :) It should look like this:
