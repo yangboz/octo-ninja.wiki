@@ -30,9 +30,15 @@
 
 3.1	与现有系统的整合
 
-face++ 提供人脸检测的离线SDK（支持Java等语言，但不包括c++）和在线的属性估计。在这种情况下，如何支持摄像头接入和实时视频流的分析？如何实现视频分析和服务器应用的接口？
+Q:face++ 提供人脸检测的离线SDK（支持Java等语言，但不包括c++）和在线的属性估计。在这种情况下，如何支持摄像头接入和实时视频流的分析？例如:Realtime interactive demo(Face++): http://www.faceplusplus.com/demo-son/
 
-Realtime interactive demo(Face++): http://www.faceplusplus.com/demo-son/
+A:通过C++时时把视频中包含人脸的图片摘取出来存为图片序列，作为Face++ API的图片输入.参考实现:http://docs.opencv.org/modules/highgui/doc/reading_and_writing_images_and_video.html
+
+Q:如何实现视频分析和服务器应用的接口？
+
+A:通过基于Spring-Boot的Maven工程，添加Face++的Jar依赖，包装为服务器应用并提供Restful API,实现代码：https://github.com/yangboz/octo-ninja/tree/master/spring-boot/rest-octo-ninja
+
+
 
 4	当前工作 
 
