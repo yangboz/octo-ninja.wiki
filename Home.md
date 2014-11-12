@@ -42,6 +42,6 @@ A:通过基于Spring-Boot的Maven工程，添加Face++的Jar依赖，包装为�
 
 4	当前工作 
 
-4.1	Face++
+4.1	Face++ API封装(Spring-Boot)
 
-对face++在人脸检测和属性估计的性能在我们收集到的实地视频上评估
+对face++在人脸检测和属性估计的性能在我们收集到的实地视频上评估 (Spring-XD)
