@@ -10,9 +10,9 @@
 
 4.Add XD_HOME environment variable pointing to the installation.
 
-add
-     
-   export XD_HOME=/Users/yangboz/spring-xd/xd in your .bash_profile file
+add in your .bash_profile file append:
+    
+    export XD_HOME=/Users/yangboz/spring-xd/xd 
 
 5.Start Spring XD server 
 
