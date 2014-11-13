@@ -44,7 +44,7 @@ or by xd-shell:
    
     http post --target=http://localhost:8091 --data '{"added_face": 0,"added_group": 1,"person_id": "c1e580c0665f6ed11d510fe4d194b37a", "person_name":"NicolasCage","tag": "demotest"}'
 
-You can test it: http://localhost:9393/metrics/counters/personCounter
+You can test it: [http://localhost:9393/metrics/counters/personCounter](http://localhost:9393/metrics/counters/personCounter)
 
 4.Let’s now create a counters that will count names and tags separately
 
