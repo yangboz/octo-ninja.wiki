@@ -108,7 +108,7 @@ You should see the data you have seen before.
 
 The original author has created very simple project for testing purposes. Give it a try: 
 
-https://github.com/yangboz/octo-ninja/tree/master/spring-boot/rest-octo-ninja
+[https://github.com/yangboz/octo-ninja/blob/master/spring-boot/rest-octo-ninja/src/main/java/constellation/PersonStreamApplication.java](https://github.com/yangboz/octo-ninja/blob/master/spring-boot/rest-octo-ninja/src/main/java/constellation/PersonStreamApplication.java)
 
 6.Enjoy your real time analytics :) It should look like this:
 
