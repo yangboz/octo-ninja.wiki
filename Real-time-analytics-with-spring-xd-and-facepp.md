@@ -106,10 +106,12 @@ You should see the data you have seen before.
 
 5.Post some more request and watch it change. Looks great :) 
 
-The original author has created very simple project for testing purposes. Give it a try: https://bitbucket.org/jakubmarciniak/spring-xd-cars-stream
+The original author has created very simple project for testing purposes. Give it a try: 
+
+https://github.com/yangboz/octo-ninja/tree/master/spring-boot/rest-octo-ninja
 
 6.Enjoy your real time analytics :) It should look like this:
 
-![https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png](https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_car.png)
+![https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_faceppp_1x.png](https://raw.githubusercontent.com/yangboz/octo-ninja/master/screenshot_dashboard_faceppp_1x.png)
 
 Reference article: [https://github.com/yangboz/octo-ninja/wiki/real-time-analytics-with-spring-xd-1.0.1.RELEASE](https://github.com/yangboz/octo-ninja/wiki/real-time-analytics-with-spring-xd-1.0.1.RELEASE)
